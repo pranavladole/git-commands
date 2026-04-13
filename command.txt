@@ -25,3 +25,6 @@ git reset --SOFT HEAD~1
 
 # to rest hard commit changes gone
 git reset --HARD HEAD~1
+
+# git to pull changes from github to local
+git pull
