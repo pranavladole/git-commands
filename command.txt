@@ -25,5 +25,3 @@ git reset --SOFT HEAD~1
 
 # to rest hard commit changes gone
 git reset --HARD HEAD~1
-
-# if you rest hard commit 
