@@ -1,3 +1,17 @@
+# clone git repo 
 git clone reponame
+
+# to initialize git repo 
 git init 
+
+# to add all files
 git add .
+
+# to add specific file 
+git add command.txt 
+
+# to push changes to github
+git push
+
+# to directly add and commit
+git commit -am "directly add and commit"
